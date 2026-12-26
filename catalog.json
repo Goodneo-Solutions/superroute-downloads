@@ -276,39 +276,46 @@
    "published_at": "2026-12-26T19:45:24Z"
   },
   "stwinstudio/sTwinStudio-linux-arm64.tar.gz": {
-   "tag": "stwinstudio-0.1.0",
-   "sha256": "3f6ebda0ab06fc78c951f178c799a6c6365b7fd29eb5bbf5b490170299c3eae9",
-   "size": 11941378,
-   "version": "0.1.0",
-   "published_at": "2026-12-26T21:44:34Z"
+   "tag": "stwinstudio-0.1.1",
+   "sha256": "230da6136c106ae79d104f4d46a6ade8626b3185b3c93153fd3ae64c27f3a154",
+   "size": 11944420,
+   "version": "0.1.1",
+   "published_at": "2026-12-26T22:14:41Z"
   },
   "stwinstudio/sTwinStudio-linux-x64.tar.gz": {
-   "tag": "stwinstudio-0.1.0",
-   "sha256": "5814ad6ef628b6b60d91dd55023ab0d7556fe1fd73f055b4d1982cf2fff06389",
-   "size": 12497362,
-   "version": "0.1.0",
-   "published_at": "2026-12-26T21:44:34Z"
+   "tag": "stwinstudio-0.1.1",
+   "sha256": "810bdbdb6cfa68dd2ea838324d37ef1ee030e7de8f45c39f710919999deccd82",
+   "size": 12504890,
+   "version": "0.1.1",
+   "published_at": "2026-12-26T22:14:41Z"
   },
   "stwinstudio/sTwinStudio-windows-arm64.zip": {
-   "tag": "stwinstudio-0.1.0",
-   "sha256": "abacbbbb8fc3fbc64194cfe2e9de5526d19de02ca432e277fb52356cd436a6ff",
-   "size": 14899107,
-   "version": "0.1.0",
-   "published_at": "2026-12-26T21:44:34Z"
+   "tag": "stwinstudio-0.1.1",
+   "sha256": "a11283800927a4090c4b78ad93050f63c2495b3b6a6149c2cca63f21da05329b",
+   "size": 14904957,
+   "version": "0.1.1",
+   "published_at": "2026-12-26T22:14:41Z"
   },
   "stwinstudio/sTwinStudio-windows-x64.zip": {
-   "tag": "stwinstudio-0.1.0",
-   "sha256": "6277f9f478f9b43e40e1801ba5008a3ac6ce8766e03ec6d5d4a6a39dbf46e192",
-   "size": 15768629,
-   "version": "0.1.0",
-   "published_at": "2026-12-26T21:44:34Z"
+   "tag": "stwinstudio-0.1.1",
+   "sha256": "e960ab47338d54cdd9aa8c4d319e9aada2a569138a82d13084a12db2b33b5bdf",
+   "size": 15776806,
+   "version": "0.1.1",
+   "published_at": "2026-12-26T22:14:41Z"
   },
   "stwinstudio/sTwinStudio.dmg": {
-   "tag": "stwinstudio-0.1.0",
-   "sha256": "09c4b9d3112fa6596a5d16f58c2de141511fbba9838c7c6eff17bb325f762dcc",
-   "size": 27277856,
-   "version": "0.1.0",
-   "published_at": "2026-12-26T21:44:34Z"
+   "tag": "stwinstudio-0.1.1",
+   "sha256": "1826d82391ce68805b22423aa38785c4c80440d56371ef89fd5924c706f81bdc",
+   "size": 27287157,
+   "version": "0.1.1",
+   "published_at": "2026-12-26T22:14:41Z"
+  },
+  "stwinstudio/stwinstudio.apk": {
+   "tag": "stwinstudio-0.1.1",
+   "sha256": "b629f2b84938480bffe34be5911f86fe96f70845c42650902943f9aabd187f79",
+   "size": 41158181,
+   "version": "0.1.1",
+   "published_at": "2026-12-26T22:14:41Z"
   },
   "superassist/SuperAssist-linux-arm64.tar.gz": {
    "tag": "superassist-0.1.5",
@@ -979,8 +986,9 @@
   "srelay/latest-cli.json": "{\n  \"linux\": {\n    \"file\": \"srelay-0.2.5-linux-x86_64\",\n    \"script\": \"install-linux.sh\",\n    \"sha256\": \"8b2da697a2ef9a1c16408a0b48d40729db46ce8efa9cc69bf987fa5c5a850e6e\"\n  },\n  \"linux-arm64\": {\n    \"file\": \"srelay-0.2.5-linux-aarch64\",\n    \"script\": \"install-linux.sh\",\n    \"sha256\": \"e354260b09479946afbf413b99ad7a8dc0ec87e3b61811b157b3123b267f613e\"\n  },\n  \"linux-armhf\": {\n    \"file\": \"srelay-0.2.5-linux-armhf\",\n    \"script\": \"install-linux.sh\",\n    \"sha256\": \"21e96cbb621b6a88acd77f265bad8f2f397685b42efe4a7f9a3a5dba5b24e22b\"\n  },\n  \"windows\": {\n    \"file\": \"srelay-0.2.5-windows-x86_64.exe\",\n    \"script\": \"install-windows.ps1\",\n    \"sha256\": \"789c9543fcbded365c90c125c52daeb0779361bbac5f2584995b20cb09c1c474\"\n  },\n  \"windows-arm64\": {\n    \"file\": \"srelay-0.2.5-windows-aarch64.exe\",\n    \"script\": \"install-windows.ps1\",\n    \"sha256\": \"72a6b31f416d716c30f82e058532c47f38bcb6c27ab7941475d5d32bf375987f\"\n  },\n  \"macos\": {\n    \"file\": \"srelay-0.2.5-macos-aarch64\",\n    \"script\": \"install-macos.sh\",\n    \"sha256\": \"f69a8f7d2b1c76d027283bfe77836296a2c011d1479e63bcc2e8b21f01d6c45d\"\n  },\n  \"macos-x64\": {\n    \"file\": \"srelay-0.2.5-macos-x86_64\",\n    \"script\": \"install-macos.sh\",\n    \"sha256\": \"7df8b5a83cb351a063637422369d90e6bfbea3e0466ecea9c6a36bb6792777b6\"\n  },\n  \"versionName\": \"0.2.5\",\n  \"commit\": \"42a2d1b\"\n}\n",
   "srelay/latest-desktop.json": "{\n  \"macos\": {\n    \"file\": \"sRelay-0.2.5-macos.dmg\",\n    \"sha256\": \"b5905982ecc647988c9b5911e2bd77baa7c28f1fa950a66e4392ae057754ed55\",\n    \"versionName\": \"0.2.5\",\n    \"commit\": \"42a2d1b\"\n  },\n  \"windows\": {\n    \"file\": \"sRelay-0.2.5-windows-x64.exe\",\n    \"sha256\": \"8ba5d8bcecf55e510821ba6491f3df5582d6a5cf1d1c7e916995230f63211f94\",\n    \"versionName\": \"0.2.5\",\n    \"commit\": \"42a2d1b\"\n  },\n  \"windows-arm64\": {\n    \"file\": \"sRelay-0.2.5-windows-arm64.exe\",\n    \"sha256\": \"4040b721b0cb5b462ee065bdd18b317d19b7356c636a773e3d220572d3df4bad\",\n    \"versionName\": \"0.2.5\",\n    \"commit\": \"42a2d1b\"\n  },\n  \"linux\": {\n    \"file\": \"sRelay-0.2.5-linux-x64.tar.gz\",\n    \"sha256\": \"ab4945fd44775df939b18b9d0015367228bc05d227c66de3b4697c8dde124304\",\n    \"versionName\": \"0.2.5\",\n    \"commit\": \"42a2d1b\"\n  },\n  \"linux-arm64\": {\n    \"file\": \"sRelay-0.2.5-linux-arm64.tar.gz\",\n    \"sha256\": \"4f42aefa870644122460df510bcf7d21abc5124bcf608681ff4bb84f85048e99\",\n    \"versionName\": \"0.2.5\",\n    \"commit\": \"42a2d1b\"\n  },\n  \"linux-armhf\": {\n    \"file\": \"sRelay-0.2.5-linux-armhf.tar.gz\",\n    \"sha256\": \"7025addd428b718c1b529d9e9f62746ed83f19aa5c1e7bd5d18b71db726eb370\",\n    \"versionName\": \"0.2.5\",\n    \"commit\": \"42a2d1b\"\n  },\n  \"versionName\": \"0.2.5\"\n}\n",
   "srelay/latest.json": "{\n  \"versionCode\": 205,\n  \"versionName\": \"0.2.5\",\n  \"apkUrl\": \"https://admin.superroute.ca/downloads/srelay/srelay.apk\",\n  \"sha256\": \"21ef40a31eca476af04f680d9cf60c36d58676b58cf9aabb4e88ed9dc13b7d0a\",\n  \"commit\": \"42a2d1b\"\n}\n",
-  "stwinstudio/SHA256SUMS.txt": "09c4b9d3112fa6596a5d16f58c2de141511fbba9838c7c6eff17bb325f762dcc  sTwinStudio.dmg\n3f6ebda0ab06fc78c951f178c799a6c6365b7fd29eb5bbf5b490170299c3eae9  sTwinStudio-linux-arm64.tar.gz\n5814ad6ef628b6b60d91dd55023ab0d7556fe1fd73f055b4d1982cf2fff06389  sTwinStudio-linux-x64.tar.gz\n6277f9f478f9b43e40e1801ba5008a3ac6ce8766e03ec6d5d4a6a39dbf46e192  sTwinStudio-windows-x64.zip\nabacbbbb8fc3fbc64194cfe2e9de5526d19de02ca432e277fb52356cd436a6ff  sTwinStudio-windows-arm64.zip\n",
-  "stwinstudio/latest-desktop.json": "{\n  \"macos\": {\n    \"file\": \"sTwinStudio.dmg\",\n    \"sha256\": \"09c4b9d3112fa6596a5d16f58c2de141511fbba9838c7c6eff17bb325f762dcc\",\n    \"versionName\": \"0.1.0\",\n    \"build\": 1,\n    \"commit\": \"d0ec9fc\"\n  },\n  \"versionName\": \"0.1.0\",\n  \"linux-arm64\": {\n    \"file\": \"sTwinStudio-linux-arm64.tar.gz\",\n    \"sha256\": \"3f6ebda0ab06fc78c951f178c799a6c6365b7fd29eb5bbf5b490170299c3eae9\",\n    \"versionName\": \"0.1.0\",\n    \"build\": 1,\n    \"commit\": \"d0ec9fc\"\n  },\n  \"linux\": {\n    \"file\": \"sTwinStudio-linux-x64.tar.gz\",\n    \"sha256\": \"5814ad6ef628b6b60d91dd55023ab0d7556fe1fd73f055b4d1982cf2fff06389\",\n    \"versionName\": \"0.1.0\",\n    \"build\": 1,\n    \"commit\": \"d0ec9fc\"\n  },\n  \"windows\": {\n    \"file\": \"sTwinStudio-windows-x64.zip\",\n    \"sha256\": \"6277f9f478f9b43e40e1801ba5008a3ac6ce8766e03ec6d5d4a6a39dbf46e192\",\n    \"versionName\": \"0.1.0\",\n    \"build\": 1,\n    \"commit\": \"477aff2\"\n  },\n  \"windows-arm64\": {\n    \"file\": \"sTwinStudio-windows-arm64.zip\",\n    \"sha256\": \"abacbbbb8fc3fbc64194cfe2e9de5526d19de02ca432e277fb52356cd436a6ff\",\n    \"versionName\": \"0.1.0\",\n    \"build\": 1,\n    \"commit\": \"477aff2\"\n  }\n}\n",
+  "stwinstudio/SHA256SUMS.txt": "b629f2b84938480bffe34be5911f86fe96f70845c42650902943f9aabd187f79  stwinstudio.apk\n810bdbdb6cfa68dd2ea838324d37ef1ee030e7de8f45c39f710919999deccd82  sTwinStudio-linux-x64.tar.gz\n230da6136c106ae79d104f4d46a6ade8626b3185b3c93153fd3ae64c27f3a154  sTwinStudio-linux-arm64.tar.gz\n1826d82391ce68805b22423aa38785c4c80440d56371ef89fd5924c706f81bdc  sTwinStudio.dmg\ne960ab47338d54cdd9aa8c4d319e9aada2a569138a82d13084a12db2b33b5bdf  sTwinStudio-windows-x64.zip\na11283800927a4090c4b78ad93050f63c2495b3b6a6149c2cca63f21da05329b  sTwinStudio-windows-arm64.zip\n",
+  "stwinstudio/latest-desktop.json": "{\n  \"macos\": {\n    \"file\": \"sTwinStudio.dmg\",\n    \"sha256\": \"1826d82391ce68805b22423aa38785c4c80440d56371ef89fd5924c706f81bdc\",\n    \"versionName\": \"0.1.1\",\n    \"build\": 2,\n    \"commit\": \"00d0f44\"\n  },\n  \"versionName\": \"0.1.1\",\n  \"linux-arm64\": {\n    \"file\": \"sTwinStudio-linux-arm64.tar.gz\",\n    \"sha256\": \"230da6136c106ae79d104f4d46a6ade8626b3185b3c93153fd3ae64c27f3a154\",\n    \"versionName\": \"0.1.1\",\n    \"build\": 2,\n    \"commit\": \"00d0f44\"\n  },\n  \"linux\": {\n    \"file\": \"sTwinStudio-linux-x64.tar.gz\",\n    \"sha256\": \"810bdbdb6cfa68dd2ea838324d37ef1ee030e7de8f45c39f710919999deccd82\",\n    \"versionName\": \"0.1.1\",\n    \"build\": 2,\n    \"commit\": \"00d0f44\"\n  },\n  \"windows\": {\n    \"file\": \"sTwinStudio-windows-x64.zip\",\n    \"sha256\": \"e960ab47338d54cdd9aa8c4d319e9aada2a569138a82d13084a12db2b33b5bdf\",\n    \"versionName\": \"0.1.1\",\n    \"build\": 2,\n    \"commit\": \"00d0f44\"\n  },\n  \"windows-arm64\": {\n    \"file\": \"sTwinStudio-windows-arm64.zip\",\n    \"sha256\": \"a11283800927a4090c4b78ad93050f63c2495b3b6a6149c2cca63f21da05329b\",\n    \"versionName\": \"0.1.1\",\n    \"build\": 2,\n    \"commit\": \"00d0f44\"\n  }\n}\n",
+  "stwinstudio/latest.json": "{\n  \"versionCode\": 2,\n  \"versionName\": \"0.1.1\",\n  \"apkUrl\": \"https://admin.superroute.ca/downloads/stwinstudio/stwinstudio.apk\",\n  \"sha256\": \"b629f2b84938480bffe34be5911f86fe96f70845c42650902943f9aabd187f79\",\n  \"commit\": \"00d0f44\"\n}\n",
   "superassist/SHA256SUMS.txt": "4b45f3c90d388954f7f72873c294e2bb3fadaa31865be51a81b130518308d46d  superassist.apk\n96b4a8376d884f716e8f44328a9efcf4c94158d682779675c4d397aa6841e045  SuperAssist.dmg\n980d17716b09bbdbb77a10dc4c43460babd8bbcc34153a4d384926be0a696178  SuperAssist-windows-x64.zip\ndb2ffae260616c0f980f595517a8ce3952c4464dddd919dea3e5da5e86228617  SuperAssist-windows-arm64.zip\n72eedcd9736150c7b48a31b6345ce7ec0f9f8e316dbcdae81e17ae548e24b732  SuperAssist-linux-x64.tar.gz\nebabdd830481cd6abaf7b9460a578aac064ef66ba2ba3451a391349f3ce87e2d  SuperAssist-linux-arm64.tar.gz\n",
   "superassist/latest-desktop.json": "{\n  \"macos\": {\n    \"file\": \"SuperAssist.dmg\",\n    \"sha256\": \"96b4a8376d884f716e8f44328a9efcf4c94158d682779675c4d397aa6841e045\",\n    \"versionName\": \"0.1.5\",\n    \"build\": 4,\n    \"commit\": \"280d5b1\"\n  },\n  \"versionName\": \"0.1.5\",\n  \"linux\": {\n    \"file\": \"SuperAssist-linux-x64.tar.gz\",\n    \"sha256\": \"72eedcd9736150c7b48a31b6345ce7ec0f9f8e316dbcdae81e17ae548e24b732\",\n    \"versionName\": \"0.1.5\",\n    \"build\": 4,\n    \"commit\": \"280d5b1\"\n  },\n  \"linux-arm64\": {\n    \"file\": \"SuperAssist-linux-arm64.tar.gz\",\n    \"sha256\": \"ebabdd830481cd6abaf7b9460a578aac064ef66ba2ba3451a391349f3ce87e2d\",\n    \"versionName\": \"0.1.5\",\n    \"build\": 4,\n    \"commit\": \"280d5b1\"\n  },\n  \"windows-arm64\": {\n    \"file\": \"SuperAssist-windows-arm64.zip\",\n    \"sha256\": \"db2ffae260616c0f980f595517a8ce3952c4464dddd919dea3e5da5e86228617\",\n    \"versionName\": \"0.1.5\",\n    \"build\": 4,\n    \"commit\": \"280d5b1\"\n  },\n  \"windows\": {\n    \"file\": \"SuperAssist-windows-x64.zip\",\n    \"sha256\": \"980d17716b09bbdbb77a10dc4c43460babd8bbcc34153a4d384926be0a696178\",\n    \"versionName\": \"0.1.5\",\n    \"build\": 4,\n    \"commit\": \"280d5b1\"\n  }\n}\n",
   "superassist/latest.json": "{\n  \"versionCode\": 4,\n  \"versionName\": \"0.1.5\",\n  \"apkUrl\": \"https://admin.superroute.ca/downloads/superassist/superassist.apk\",\n  \"sha256\": \"4b45f3c90d388954f7f72873c294e2bb3fadaa31865be51a81b130518308d46d\",\n  \"commit\": \"280d5b1\"\n}\n",
