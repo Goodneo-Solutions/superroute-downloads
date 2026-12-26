@@ -17,7 +17,6 @@ from concurrent.futures import ThreadPoolExecutor
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = ROOT / "public" / "downloads"
-CATALOG = ROOT / "catalog.json"
 REPO = "Goodneo-Solutions/superroute-downloads"
 SAFE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._+-]*$")
 
@@ -185,7 +184,8 @@ def merge(catalog, files, texts, products):
 
 
 def check():
-    catalog, bad = load(CATALOG.read_text("utf-8")), 0
+    run("git", "fetch", "-q", "origin", "main")
+    catalog, bad = load(run("git", "show", "origin/main:catalog.json").stdout), 0
     by_tag = {}
     for rel, one in catalog["files"].items():
         by_tag.setdefault(one["tag"], []).append((rel, one))
@@ -263,6 +263,10 @@ def main():
                 run("git", "worktree", "remove", "--force", str(tree), ok=True)
         if pushed:
             run("git", "fetch", "-q", "origin", "main")
+            # This checkout follows, its installers and manifests untouched.
+            if run("git", "branch", "--show-current").stdout.strip() == "main" and run("git", "merge-base", "--is-ancestor", "main", "origin/main", ok=True).returncode == 0:
+                run("git", "reset", "-q", "origin/main", ok=True)
+                run("git", "checkout", "-q", "--", "catalog.json", ok=True)
             print("published; the download center shows it within a few minutes")
             return
         time.sleep(2)
