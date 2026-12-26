@@ -1,0 +1,38 @@
+{
+  "macos": {
+    "file": "SuperMart.dmg",
+    "sha256": "f986a339f77cbf06c0c88774647c1b1cfb6efa24542d9de025f2c82e7be2328c",
+    "versionName": "1.0.15",
+    "build": 10015,
+    "commit": "c3f52cf"
+  },
+  "versionName": "1.0.15",
+  "linux": {
+    "file": "SuperMart-linux-x64.tar.gz",
+    "sha256": "4845c7fd35e007223c98efc655bfb2787ecf940e99b8787ded423c71c3c59d2f",
+    "versionName": "1.0.15",
+    "build": 10015,
+    "commit": "c3f52cf"
+  },
+  "windows": {
+    "file": "SuperMart-windows-x64.zip",
+    "sha256": "afcdc85423d1ed2bd1ff63ff5fd8dee011646395f8f4b8e78267c09a7e3245de",
+    "versionName": "1.0.15",
+    "build": 10015,
+    "commit": "c3f52cf"
+  },
+  "windows-arm64": {
+    "file": "SuperMart-windows-arm64.zip",
+    "sha256": "da163bf926ebadeda7b2e828de42820cfd5bd08c0f4f1c1c9730f57ae5ba6262",
+    "versionName": "1.0.15",
+    "build": 10015,
+    "commit": "c3f52cf"
+  },
+  "linux-arm64": {
+    "file": "SuperMart-linux-arm64.tar.gz",
+    "sha256": "539e705433efd5e90dad0275713811ebf1caf021681b68404fe64f9a354f3267",
+    "versionName": "1.0.15",
+    "build": 10015,
+    "commit": "c3f52cf"
+  }
+}

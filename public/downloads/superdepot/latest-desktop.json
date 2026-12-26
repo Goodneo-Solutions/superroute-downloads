@@ -1,0 +1,38 @@
+{
+  "macos": {
+    "file": "SuperDepot.dmg",
+    "sha256": "328370a95aaec391dfa304c06ecc5fe0b2352700a6f20325efbc063f9385a56d",
+    "versionName": "1.6.59",
+    "build": 108,
+    "commit": "87c6394"
+  },
+  "versionName": "1.6.59",
+  "windows": {
+    "file": "SuperDepot-windows-x64.zip",
+    "sha256": "67359758efeb2890d85e5560a54014c7c70c8984e83cbd0bad70e5994198f9ca",
+    "versionName": "1.6.59",
+    "build": 108,
+    "commit": "87c6394"
+  },
+  "windows-arm64": {
+    "file": "SuperDepot-windows-arm64.zip",
+    "sha256": "e65343a9dd8700d635a6a3fddec8be24f7be11c8186bba1476ed5c2ef1100ba3",
+    "versionName": "1.6.59",
+    "build": 108,
+    "commit": "87c6394"
+  },
+  "linux": {
+    "file": "SuperDepot-linux-x64.tar.gz",
+    "sha256": "249e08bb8661c058eddce8563b8c929db5ccbc31c79ae6a7ac7bbe1047ac3255",
+    "versionName": "1.6.59",
+    "build": 108,
+    "commit": "87c6394"
+  },
+  "linux-arm64": {
+    "file": "SuperDepot-linux-arm64.tar.gz",
+    "sha256": "c9120b8051086b3ad09d8dd03af437bc6ae489414f54e42060e63774909e7f58",
+    "versionName": "1.6.59",
+    "build": 108,
+    "commit": "87c6394"
+  }
+}

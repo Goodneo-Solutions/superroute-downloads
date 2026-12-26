@@ -1,0 +1,2 @@
+bf8ab0e164e3c69e1561f14bcd354418c8109be21c8285c18362f1f24073af07  superkiosk-linux-amd64.tar.gz
+a7369063e9b12a9782f5adcf2dfb0d8af71d259e48b8ce778ea72e30ee225763  superkiosk-linux-arm64.tar.gz

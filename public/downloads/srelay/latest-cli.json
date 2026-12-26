@@ -1,0 +1,39 @@
+{
+  "linux": {
+    "file": "srelay-0.2.5-linux-x86_64",
+    "script": "install-linux.sh",
+    "sha256": "8b2da697a2ef9a1c16408a0b48d40729db46ce8efa9cc69bf987fa5c5a850e6e"
+  },
+  "linux-arm64": {
+    "file": "srelay-0.2.5-linux-aarch64",
+    "script": "install-linux.sh",
+    "sha256": "e354260b09479946afbf413b99ad7a8dc0ec87e3b61811b157b3123b267f613e"
+  },
+  "linux-armhf": {
+    "file": "srelay-0.2.5-linux-armhf",
+    "script": "install-linux.sh",
+    "sha256": "21e96cbb621b6a88acd77f265bad8f2f397685b42efe4a7f9a3a5dba5b24e22b"
+  },
+  "windows": {
+    "file": "srelay-0.2.5-windows-x86_64.exe",
+    "script": "install-windows.ps1",
+    "sha256": "789c9543fcbded365c90c125c52daeb0779361bbac5f2584995b20cb09c1c474"
+  },
+  "windows-arm64": {
+    "file": "srelay-0.2.5-windows-aarch64.exe",
+    "script": "install-windows.ps1",
+    "sha256": "72a6b31f416d716c30f82e058532c47f38bcb6c27ab7941475d5d32bf375987f"
+  },
+  "macos": {
+    "file": "srelay-0.2.5-macos-aarch64",
+    "script": "install-macos.sh",
+    "sha256": "f69a8f7d2b1c76d027283bfe77836296a2c011d1479e63bcc2e8b21f01d6c45d"
+  },
+  "macos-x64": {
+    "file": "srelay-0.2.5-macos-x86_64",
+    "script": "install-macos.sh",
+    "sha256": "7df8b5a83cb351a063637422369d90e6bfbea3e0466ecea9c6a36bb6792777b6"
+  },
+  "versionName": "0.2.5",
+  "commit": "42a2d1b"
+}

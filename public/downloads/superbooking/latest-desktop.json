@@ -1,0 +1,38 @@
+{
+  "macos": {
+    "file": "SuperBooking.dmg",
+    "sha256": "05e085cba347d84c7ec4bd71b9be88dbeaa6d8b1c21ff965f03dad75d6c5f236",
+    "versionName": "1.1.10",
+    "build": 10110,
+    "commit": "8e8d2ee"
+  },
+  "versionName": "1.1.10",
+  "linux": {
+    "file": "SuperBooking-linux-x64.tar.gz",
+    "sha256": "3e863e2038b45e6b61e478a611f0e359b74587e08f5045283782ddd4317f4d07",
+    "versionName": "1.1.10",
+    "build": 10110,
+    "commit": "8e8d2ee"
+  },
+  "windows": {
+    "file": "SuperBooking-windows-x64.zip",
+    "sha256": "1a649765b3baa984ed2db80e7871bdc80422387c12bb7aa6fd87a625221142e8",
+    "versionName": "1.1.10",
+    "build": 10110,
+    "commit": "8e8d2ee"
+  },
+  "windows-arm64": {
+    "file": "SuperBooking-windows-arm64.zip",
+    "sha256": "466ceade182e299c7fe4cebf9353608aa69a985f8e024b1646f5156f25760d8a",
+    "versionName": "1.1.10",
+    "build": 10110,
+    "commit": "8e8d2ee"
+  },
+  "linux-arm64": {
+    "file": "SuperBooking-linux-arm64.tar.gz",
+    "sha256": "6378c0c3a6b57eed6bb06da577e5e18cf8be2980cb6a669c3b4d85ab18b5ec4a",
+    "versionName": "1.1.10",
+    "build": 10110,
+    "commit": "8e8d2ee"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "macos": {
+    "file": "sRelay-0.2.5-macos.dmg",
+    "sha256": "b5905982ecc647988c9b5911e2bd77baa7c28f1fa950a66e4392ae057754ed55",
+    "versionName": "0.2.5",
+    "commit": "42a2d1b"
+  },
+  "windows": {
+    "file": "sRelay-0.2.5-windows-x64.exe",
+    "sha256": "8ba5d8bcecf55e510821ba6491f3df5582d6a5cf1d1c7e916995230f63211f94",
+    "versionName": "0.2.5",
+    "commit": "42a2d1b"
+  },
+  "windows-arm64": {
+    "file": "sRelay-0.2.5-windows-arm64.exe",
+    "sha256": "4040b721b0cb5b462ee065bdd18b317d19b7356c636a773e3d220572d3df4bad",
+    "versionName": "0.2.5",
+    "commit": "42a2d1b"
+  },
+  "linux": {
+    "file": "sRelay-0.2.5-linux-x64.tar.gz",
+    "sha256": "ab4945fd44775df939b18b9d0015367228bc05d227c66de3b4697c8dde124304",
+    "versionName": "0.2.5",
+    "commit": "42a2d1b"
+  },
+  "linux-arm64": {
+    "file": "sRelay-0.2.5-linux-arm64.tar.gz",
+    "sha256": "4f42aefa870644122460df510bcf7d21abc5124bcf608681ff4bb84f85048e99",
+    "versionName": "0.2.5",
+    "commit": "42a2d1b"
+  },
+  "linux-armhf": {
+    "file": "sRelay-0.2.5-linux-armhf.tar.gz",
+    "sha256": "7025addd428b718c1b529d9e9f62746ed83f19aa5c1e7bd5d18b71db726eb370",
+    "versionName": "0.2.5",
+    "commit": "42a2d1b"
+  },
+  "versionName": "0.2.5"
+}

@@ -1,0 +1,2 @@
+3d9d36c8edf231fb718b54a4b7beac917ad8f12b86d4b2fd3649604d4e567ee5  superkiosk-windows-amd64.zip
+3beca880ad81c5bd5bdba0291cc6a901cc09f1578604d275d7320cdb4ee45cb0  superkiosk-windows-arm64.zip

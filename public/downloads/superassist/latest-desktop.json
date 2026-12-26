@@ -1,0 +1,38 @@
+{
+  "macos": {
+    "file": "SuperAssist.dmg",
+    "sha256": "96b4a8376d884f716e8f44328a9efcf4c94158d682779675c4d397aa6841e045",
+    "versionName": "0.1.5",
+    "build": 4,
+    "commit": "280d5b1"
+  },
+  "versionName": "0.1.5",
+  "linux": {
+    "file": "SuperAssist-linux-x64.tar.gz",
+    "sha256": "72eedcd9736150c7b48a31b6345ce7ec0f9f8e316dbcdae81e17ae548e24b732",
+    "versionName": "0.1.5",
+    "build": 4,
+    "commit": "280d5b1"
+  },
+  "linux-arm64": {
+    "file": "SuperAssist-linux-arm64.tar.gz",
+    "sha256": "ebabdd830481cd6abaf7b9460a578aac064ef66ba2ba3451a391349f3ce87e2d",
+    "versionName": "0.1.5",
+    "build": 4,
+    "commit": "280d5b1"
+  },
+  "windows-arm64": {
+    "file": "SuperAssist-windows-arm64.zip",
+    "sha256": "db2ffae260616c0f980f595517a8ce3952c4464dddd919dea3e5da5e86228617",
+    "versionName": "0.1.5",
+    "build": 4,
+    "commit": "280d5b1"
+  },
+  "windows": {
+    "file": "SuperAssist-windows-x64.zip",
+    "sha256": "980d17716b09bbdbb77a10dc4c43460babd8bbcc34153a4d384926be0a696178",
+    "versionName": "0.1.5",
+    "build": 4,
+    "commit": "280d5b1"
+  }
+}

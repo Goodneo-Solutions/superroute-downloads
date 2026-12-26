@@ -1,0 +1,38 @@
+{
+  "macos": {
+    "file": "SuperRemote.dmg",
+    "sha256": "b74158dd91129d87d036ca0dc70e1779812d763f2f060ce75d82aacf3613e451",
+    "versionName": "0.6.11",
+    "build": 27,
+    "commit": "acb230bd6"
+  },
+  "windows": {
+    "file": "SuperRemote-0.6.11-windows-x64.exe",
+    "sha256": "0a56ee6339d67dcfe70a547048bf1dd25e5fa98a2e301589bf265981bddbfb38",
+    "versionName": "0.6.11",
+    "build": 27,
+    "commit": "acb230bd6"
+  },
+  "windows-arm64": {
+    "file": "SuperRemote-0.6.11-windows-arm64.exe",
+    "sha256": "5a02472d7df9be11846666b9b87494ccbd04f2ac3c3984749abf8625e9c16508",
+    "versionName": "0.6.11",
+    "build": 27,
+    "commit": "acb230bd6"
+  },
+  "linux": {
+    "file": "superremote-0.6.11-linux-x64.deb",
+    "sha256": "7844dd5a216db90fc9153d3fc710588a1eadbb3fb8222a62eee7d8f86e0fd2f5",
+    "versionName": "0.6.11",
+    "build": 27,
+    "commit": "acb230bd6"
+  },
+  "linux-arm64": {
+    "file": "superremote-0.6.11-linux-arm64.deb",
+    "sha256": "ffd72b754a81ea12508c1758cf4541f8e6706e03a576b38555059e20a6acc367",
+    "versionName": "0.6.11",
+    "build": 27,
+    "commit": "acb230bd6"
+  },
+  "versionName": "0.6.11"
+}
