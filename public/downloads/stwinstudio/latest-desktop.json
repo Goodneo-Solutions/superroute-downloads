@@ -1,0 +1,38 @@
+{
+  "macos": {
+    "file": "sTwinStudio.dmg",
+    "sha256": "09c4b9d3112fa6596a5d16f58c2de141511fbba9838c7c6eff17bb325f762dcc",
+    "versionName": "0.1.0",
+    "build": 1,
+    "commit": "d0ec9fc"
+  },
+  "versionName": "0.1.0",
+  "linux-arm64": {
+    "file": "sTwinStudio-linux-arm64.tar.gz",
+    "sha256": "3f6ebda0ab06fc78c951f178c799a6c6365b7fd29eb5bbf5b490170299c3eae9",
+    "versionName": "0.1.0",
+    "build": 1,
+    "commit": "d0ec9fc"
+  },
+  "linux": {
+    "file": "sTwinStudio-linux-x64.tar.gz",
+    "sha256": "5814ad6ef628b6b60d91dd55023ab0d7556fe1fd73f055b4d1982cf2fff06389",
+    "versionName": "0.1.0",
+    "build": 1,
+    "commit": "d0ec9fc"
+  },
+  "windows": {
+    "file": "sTwinStudio-windows-x64.zip",
+    "sha256": "6277f9f478f9b43e40e1801ba5008a3ac6ce8766e03ec6d5d4a6a39dbf46e192",
+    "versionName": "0.1.0",
+    "build": 1,
+    "commit": "477aff2"
+  },
+  "windows-arm64": {
+    "file": "sTwinStudio-windows-arm64.zip",
+    "sha256": "abacbbbb8fc3fbc64194cfe2e9de5526d19de02ca432e277fb52356cd436a6ff",
+    "versionName": "0.1.0",
+    "build": 1,
+    "commit": "477aff2"
+  }
+}
