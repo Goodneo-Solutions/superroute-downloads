@@ -1,0 +1,8 @@
+# Installers are release assets, never git files: tools/publish.py uploads them.
+/public/downloads/**
+!/public/downloads/**/
+!/public/downloads/**/*.json
+!/public/downloads/**/*.sig
+!/public/downloads/**/SHA256SUMS.txt
+.DS_Store
+__pycache__/
