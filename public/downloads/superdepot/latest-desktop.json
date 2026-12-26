@@ -1,38 +1,38 @@
 {
   "macos": {
     "file": "SuperDepot.dmg",
-    "sha256": "f2d7b533b95e4d9ab8d19c2f67c5d072609791930265df1312edc15eb5c9d483",
-    "versionName": "1.6.60",
-    "build": 109,
-    "commit": "8433391"
+    "sha256": "ebda2a78d2219cbf314517908461a726b1465b39c0f46d2dfbd3ec81b630b75c",
+    "versionName": "1.6.61",
+    "build": 110,
+    "commit": "6fbf92f"
   },
-  "versionName": "1.6.60",
+  "versionName": "1.6.61",
   "windows": {
     "file": "SuperDepot-windows-x64.zip",
-    "sha256": "f50aee284493019c85fa981e886879590706e208a6d67816d78e1952d0aa1320",
-    "versionName": "1.6.60",
-    "build": 109,
-    "commit": "8433391"
+    "sha256": "0675d0e4b6c4f8e1b264d39dba14c61148bdc7da37dfa4c0d7194710bb863ba5",
+    "versionName": "1.6.61",
+    "build": 110,
+    "commit": "893d274"
   },
   "windows-arm64": {
     "file": "SuperDepot-windows-arm64.zip",
-    "sha256": "1f0195499a52799b278f90fd883ef57bcc344071387890dbd5fae7efc805f1f6",
-    "versionName": "1.6.60",
-    "build": 109,
-    "commit": "8433391"
+    "sha256": "65947edc247ff6f3b8fcc02c1c847139bb1417e83c56cbe44915c3383a8c01d7",
+    "versionName": "1.6.61",
+    "build": 110,
+    "commit": "893d274"
   },
   "linux": {
     "file": "SuperDepot-linux-x64.tar.gz",
-    "sha256": "4017534448152d93ab2d665a5081152b9dd9616c40d4403afbe805be1c01f978",
-    "versionName": "1.6.60",
-    "build": 109,
-    "commit": "8433391"
+    "sha256": "7cf3d216a9c63671760d8a0abac23b3fa2709a28513f6f73d8c8617bdc28f2c8",
+    "versionName": "1.6.61",
+    "build": 110,
+    "commit": "893d274"
   },
   "linux-arm64": {
     "file": "SuperDepot-linux-arm64.tar.gz",
-    "sha256": "16b0c86060c3ae0c34e326579270d60773b5171ff5cdf403cd59df264f53141c",
-    "versionName": "1.6.60",
-    "build": 109,
-    "commit": "8433391"
+    "sha256": "8f6912ece1c48d7ade6617979c05139b077975a1fb66b61d8e23cda1108b2f24",
+    "versionName": "1.6.61",
+    "build": 110,
+    "commit": "893d274"
   }
 }
