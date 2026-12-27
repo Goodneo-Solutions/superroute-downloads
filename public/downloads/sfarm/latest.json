@@ -1,35 +1,35 @@
 {
-  "versionName": "0.2.66",
+  "versionName": "0.2.67",
   "builds": {
     "linux-aarch64": {
-      "file": "sfarm-0.2.66-linux-aarch64",
-      "sha256": "b374021928145715dd952a0445bb797ca48ccef80da0588961abed594409a4de",
-      "size": 10790376
+      "file": "sfarm-0.2.67-linux-aarch64",
+      "sha256": "6f7a5c257a2000e0897e9cd5c7ce92714dc69eaae9a32705ade53e0ec1ced058",
+      "size": 10876072
     },
     "linux-x86_64-v2": {
-      "file": "sfarm-0.2.66-linux-x86_64-v2",
-      "sha256": "9b9c71865952573d3ee685f2d1309ddf79b319caa60511f1b3804f88f3c7e6a0",
-      "size": 13204808
+      "file": "sfarm-0.2.67-linux-x86_64-v2",
+      "sha256": "12fbc8e9c65fb94587e97fd058c708fb6717a5e025b48c62a00fe39696646cc2",
+      "size": 13318536
     },
     "linux-x86_64-v3": {
-      "file": "sfarm-0.2.66-linux-x86_64-v3",
-      "sha256": "8d89846d9214437be49f4531995115fadafbd7524a23efa7a62897a2b851d6d0",
-      "size": 13379016
+      "file": "sfarm-0.2.67-linux-x86_64-v3",
+      "sha256": "beed062e44409f8ede6563fa94179428de368b6addd0ac66f3dadeb0a1a81d77",
+      "size": 13494152
     },
     "macos-universal": {
-      "file": "sfarm-0.2.66-macos-universal",
-      "sha256": "d5444abaa84305457116239dff14c508d9e4a245fcfd44c6058def402e9a812f",
-      "size": 21561344
+      "file": "sfarm-0.2.67-macos-universal",
+      "sha256": "f40e5f87569fe456a80c5f8b378acf026029661697c98146c319920a046563c3",
+      "size": 21725392
     },
     "windows-x86_64-v2": {
-      "file": "sfarm-0.2.66-windows-x86_64-v2.exe",
-      "sha256": "6db1e50f7f097660fdc546275dac4a7e7b9b12ad288485ead4e66bb6eeffd345",
-      "size": 10552592
+      "file": "sfarm-0.2.67-windows-x86_64-v2.exe",
+      "sha256": "7bd911f04ad378537ec10feadb14a1516c56d79ce4b1b07afc4954bba1295d1b",
+      "size": 10657040
     },
     "windows-x86_64-v3": {
-      "file": "sfarm-0.2.66-windows-x86_64-v3.exe",
-      "sha256": "24934e7f5804b20708d477ce5e8fa9fc31975115c5794b70b1005054c1c49a2a",
-      "size": 10662672
+      "file": "sfarm-0.2.67-windows-x86_64-v3.exe",
+      "sha256": "87a0fa757eec74cdc97ddf912a710b03d2b5577571473779429e99243db2059c",
+      "size": 10773264
     }
   }
 }
