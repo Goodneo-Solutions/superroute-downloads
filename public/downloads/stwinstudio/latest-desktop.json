@@ -1,38 +1,38 @@
 {
   "macos": {
     "file": "sTwinStudio.dmg",
-    "sha256": "71a837de23cf8a7f256abc2d06955385d3a65f8fc514d56bb908247fb653c48e",
-    "versionName": "0.1.6",
-    "build": 5,
-    "commit": "6f83b68"
+    "sha256": "3972471d26d941c97505f072b227d9a819bb55750df1a1628a60c7978d167656",
+    "versionName": "0.1.7",
+    "build": 6,
+    "commit": "d20e134"
   },
-  "versionName": "0.1.6",
+  "versionName": "0.1.7",
   "linux-arm64": {
     "file": "sTwinStudio-linux-arm64.tar.gz",
-    "sha256": "01b79185748c7e19c65c11e92864d79992b6a0396b92668b835fd04bd2cf8953",
-    "versionName": "0.1.6",
-    "build": 5,
-    "commit": "6f83b68"
+    "sha256": "0d952ea0f55b1f360dc2b7920a3367213f21ec35bb435c26fd1614a69bd73f48",
+    "versionName": "0.1.7",
+    "build": 6,
+    "commit": "d20e134"
   },
   "linux": {
     "file": "sTwinStudio-linux-x64.tar.gz",
-    "sha256": "6e8941edb7d96998e24545add71cf5ddcec171ea8d8c0cbc139bdf9ab7b83204",
-    "versionName": "0.1.6",
-    "build": 5,
-    "commit": "6f83b68"
+    "sha256": "08de466d14ef71aaea423013cc4cb4e62e4494f7f8e4e74382605cc32b870e3b",
+    "versionName": "0.1.7",
+    "build": 6,
+    "commit": "d20e134"
   },
   "windows": {
     "file": "sTwinStudio-windows-x64.zip",
-    "sha256": "5ea15dd51f61035f7082d069e835555021f7d618527d903547c94d3b5c5a4ceb",
-    "versionName": "0.1.6",
-    "build": 5,
-    "commit": "6f83b68"
+    "sha256": "22e6e3928a99996a025a0727a644b4fc6131410c65aa00a77803f8dd480f4e9d",
+    "versionName": "0.1.7",
+    "build": 6,
+    "commit": "d20e134"
   },
   "windows-arm64": {
     "file": "sTwinStudio-windows-arm64.zip",
-    "sha256": "3b698589f4c18a27679d57825ca6c0c7dc4b2d1ba37d7bf453910589638146ec",
-    "versionName": "0.1.6",
-    "build": 5,
-    "commit": "6f83b68"
+    "sha256": "76c8091822e45a1197e45f980e8a6a3cbf67a917537f30de17bfa6f942ab9c4a",
+    "versionName": "0.1.7",
+    "build": 6,
+    "commit": "d20e134"
   }
 }
