@@ -1,7 +1,7 @@
 {
-  "versionCode": 110,
-  "versionName": "1.6.61",
+  "versionCode": 111,
+  "versionName": "1.6.62",
   "apkUrl": "https://admin.superroute.ca/downloads/superdepot/superdepot.apk",
-  "sha256": "5ce4afc1959d275b05114ab0b0c831ba0c2bcc81ab683ceb416f29e721a625f0",
-  "commit": "6fbf92f"
+  "sha256": "5114e502195ab1a597648edffe03d083fccb9a4c56dca4d7ea44ff8140255677",
+  "commit": "6b7f9ad"
 }
