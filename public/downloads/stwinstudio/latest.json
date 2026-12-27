@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "0.1.2",
+  "versionCode": 4,
+  "versionName": "0.1.5",
   "apkUrl": "https://admin.superroute.ca/downloads/stwinstudio/stwinstudio.apk",
-  "sha256": "e29293342554e604d04454d81245d596a0d49e241dad4fd5474d0bc956815aeb",
-  "commit": "8c1ee49"
+  "sha256": "a113a6a0d8d8888dc39ecd70a7f3a51f2cae85716ba3190366390381f260e842",
+  "commit": "34adabf"
 }
