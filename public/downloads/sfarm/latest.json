@@ -20,16 +20,6 @@
       "file": "sfarm-0.2.67-macos-universal",
       "sha256": "f40e5f87569fe456a80c5f8b378acf026029661697c98146c319920a046563c3",
       "size": 21725392
-    },
-    "windows-x86_64-v2": {
-      "file": "sfarm-0.2.67-windows-x86_64-v2.exe",
-      "sha256": "7bd911f04ad378537ec10feadb14a1516c56d79ce4b1b07afc4954bba1295d1b",
-      "size": 10657040
-    },
-    "windows-x86_64-v3": {
-      "file": "sfarm-0.2.67-windows-x86_64-v3.exe",
-      "sha256": "87a0fa757eec74cdc97ddf912a710b03d2b5577571473779429e99243db2059c",
-      "size": 10773264
     }
   }
 }
