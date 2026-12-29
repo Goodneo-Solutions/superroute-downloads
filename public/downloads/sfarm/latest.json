@@ -1,25 +1,35 @@
 {
-  "versionName": "0.2.68",
+  "versionName": "0.2.69",
   "builds": {
     "linux-aarch64": {
-      "file": "sfarm-0.2.68-linux-aarch64",
-      "sha256": "624b0c119c3e37bf0dbd8dbb3b15de056c1916b48bb28300e43385b8aca876d2",
-      "size": 10919592
+      "file": "sfarm-0.2.69-linux-aarch64",
+      "sha256": "0a18b537364e2109682cd068b881a5c02f624a4b3ecac3d5b39d869e12b276d9",
+      "size": 11382440
     },
     "linux-x86_64-v2": {
-      "file": "sfarm-0.2.68-linux-x86_64-v2",
-      "sha256": "5b3dece77e2d6c7902a10448e29cbeb7f860645f721e467ead1dee0787e3aa70",
-      "size": 13387080
+      "file": "sfarm-0.2.69-linux-x86_64-v2",
+      "sha256": "ed9b50ac2a31ba78a0b84b4b8c204e5782568cf3c954346e4ab88565d8b53270",
+      "size": 13947720
     },
     "linux-x86_64-v3": {
-      "file": "sfarm-0.2.68-linux-x86_64-v3",
-      "sha256": "35a7185614e8bee5173bb4618cf3f46d52ca20b31514fef5a13bb881f9ebd4c8",
-      "size": 13564744
+      "file": "sfarm-0.2.69-linux-x86_64-v3",
+      "sha256": "8012ee8843f983b4de5edac0aeb5496342ea6e7260d3e8198310108ed5364805",
+      "size": 14167688
     },
     "macos-universal": {
-      "file": "sfarm-0.2.68-macos-universal",
-      "sha256": "768f129c6510379fa7855fdf3638cb6fb58dc5387bb46f0f693b532d0efcc0c3",
-      "size": 21840208
+      "file": "sfarm-0.2.69-macos-universal",
+      "sha256": "2ff0436d918c3f7c4d43ab502a21212d626b68fa8d43dce6e7ea95d37354368a",
+      "size": 22824656
+    },
+    "windows-x86_64-v2": {
+      "file": "sfarm-0.2.69-windows-x86_64-v2.exe",
+      "sha256": "064755e7d8073422cfddefbf3736d1cf41308417ce955045450e1cbdfc465d8e",
+      "size": 11243792
+    },
+    "windows-x86_64-v3": {
+      "file": "sfarm-0.2.69-windows-x86_64-v3.exe",
+      "sha256": "e22ff7f323e14d25463a8f23a2e8fa49a4c168aa52e761a8760334084c77e17d",
+      "size": 11409168
     }
   }
 }
