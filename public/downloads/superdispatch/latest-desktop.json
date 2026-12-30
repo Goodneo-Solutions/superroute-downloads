@@ -1,18 +1,18 @@
 {
   "macos": {
     "file": "SuperDispatch.dmg",
-    "sha256": "c8b383d7c8d3829f3331643275ab856620fcf77945a06a175d5c10d96ce619a6",
-    "versionName": "1.0.15",
-    "build": 17,
-    "commit": "6ff32c6"
+    "sha256": "72eb3490cbedbd91af29d3c38676f5134598d4219b4c8155e9832bae4cc0ac88",
+    "versionName": "1.0.16",
+    "build": 18,
+    "commit": "2455564"
   },
-  "versionName": "1.0.15",
+  "versionName": "1.0.16",
   "windows": {
     "file": "SuperDispatch-windows-x64.zip",
-    "sha256": "412bf25158adaa8c3e2b4f77ff6c23b92fe6a438f85940158370bb17a881519f",
-    "versionName": "1.0.15",
-    "build": 17,
-    "commit": "6ff32c6"
+    "sha256": "fb19fd514993be7ae744af33a892f4a696340c4cf9d26a73601bccc80c9d961c",
+    "versionName": "1.0.16",
+    "build": 18,
+    "commit": "2455564"
   },
   "windows-arm64": {
     "file": "SuperDispatch-windows-arm64.zip",
