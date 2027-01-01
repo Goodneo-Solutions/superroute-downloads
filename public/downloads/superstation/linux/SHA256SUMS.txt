@@ -1,2 +1,2 @@
-113e25d286d5a7cf1f55269557afc991a7eaf734f9d4e0af693ad9d9ae00f7af  superstation-linux-amd64.tar.gz
-19962bc0943d4a797a4cf025be056c7a73e1545a199c6cd11ade5d02e712afe6  superstation-linux-arm64.tar.gz
+8f286c0bf15d21e3975a1221bd03463d59bf2fcdc90a0cf5f83f3d8898197705  superstation-linux-amd64.tar.gz
+29f399df1d1ccc68199225fa3589382c62b63f34c878d7b1bda68c0d4beb0be9  superstation-linux-arm64.tar.gz
