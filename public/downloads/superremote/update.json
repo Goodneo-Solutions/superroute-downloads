@@ -2,28 +2,28 @@
   "schema_version": 1,
   "app": "superremote",
   "package_id": "superremote",
-  "version": "0.6.11",
-  "release_id": "0.6.11",
-  "published_at": "2026-12-22T22:54:16Z",
+  "version": "0.6.15",
+  "release_id": "0.6.15",
+  "published_at": "2027-01-02T08:06:35Z",
   "signature_key_id": "2026-12-superremote-update",
   "artifacts": [
     {
       "platform": "windows",
       "arch": "x86_64",
       "format": "exe",
-      "url": "https://admin.superroute.ca/downloads/superremote/SuperRemote-0.6.11-windows-x64.exe",
-      "file_name": "SuperRemote-0.6.11-windows-x64.exe",
-      "size": 27653888,
-      "sha256": "0a56ee6339d67dcfe70a547048bf1dd25e5fa98a2e301589bf265981bddbfb38"
+      "url": "https://admin.superroute.ca/downloads/superremote/SuperRemote-0.6.15-windows-x64.exe",
+      "file_name": "SuperRemote-0.6.15-windows-x64.exe",
+      "size": 27766016,
+      "sha256": "e6660d9eb59968f648ae4aa9fde5acd1e73cc69be063577a5a3cf92805b590d4"
     },
     {
       "platform": "windows",
       "arch": "aarch64",
       "format": "exe",
-      "url": "https://admin.superroute.ca/downloads/superremote/SuperRemote-0.6.11-windows-arm64.exe",
-      "file_name": "SuperRemote-0.6.11-windows-arm64.exe",
-      "size": 24544512,
-      "sha256": "5a02472d7df9be11846666b9b87494ccbd04f2ac3c3984749abf8625e9c16508"
+      "url": "https://admin.superroute.ca/downloads/superremote/SuperRemote-0.6.15-windows-arm64.exe",
+      "file_name": "SuperRemote-0.6.15-windows-arm64.exe",
+      "size": 24642816,
+      "sha256": "31422548966d64faab4633645bcbbb6d562bad703283a5482b40ed7cd358e2e9"
     },
     {
       "platform": "macos",
@@ -31,26 +31,26 @@
       "format": "dmg",
       "url": "https://admin.superroute.ca/downloads/superremote/SuperRemote.dmg",
       "file_name": "SuperRemote.dmg",
-      "size": 38020781,
-      "sha256": "b74158dd91129d87d036ca0dc70e1779812d763f2f060ce75d82aacf3613e451"
+      "size": 38082713,
+      "sha256": "022192da6f3f44f1bafd30fd48274fb45c07606820f6e4ffb66dc267c04b81a2"
     },
     {
       "platform": "linux",
       "arch": "x86_64",
       "format": "deb",
-      "url": "https://admin.superroute.ca/downloads/superremote/superremote-0.6.11-linux-x64.deb",
-      "file_name": "superremote-0.6.11-linux-x64.deb",
-      "size": 29204656,
-      "sha256": "7844dd5a216db90fc9153d3fc710588a1eadbb3fb8222a62eee7d8f86e0fd2f5"
+      "url": "https://admin.superroute.ca/downloads/superremote/superremote-0.6.15-linux-x64.deb",
+      "file_name": "superremote-0.6.15-linux-x64.deb",
+      "size": 29230418,
+      "sha256": "12c55f434e382d1330f73318895575d31731074acb708f74d26caed3a6e9f101"
     },
     {
       "platform": "linux",
       "arch": "aarch64",
       "format": "deb",
-      "url": "https://admin.superroute.ca/downloads/superremote/superremote-0.6.11-linux-arm64.deb",
-      "file_name": "superremote-0.6.11-linux-arm64.deb",
-      "size": 28920708,
-      "sha256": "ffd72b754a81ea12508c1758cf4541f8e6706e03a576b38555059e20a6acc367"
+      "url": "https://admin.superroute.ca/downloads/superremote/superremote-0.6.15-linux-arm64.deb",
+      "file_name": "superremote-0.6.15-linux-arm64.deb",
+      "size": 28954048,
+      "sha256": "764fc930d2f041d634de5ebd37b3749731bf6c66120927ab08b49a3d1c350878"
     },
     {
       "platform": "android",
@@ -58,8 +58,8 @@
       "format": "apk",
       "url": "https://admin.superroute.ca/downloads/superremote/superremote.apk",
       "file_name": "superremote.apk",
-      "size": 68691142,
-      "sha256": "351af0753aefd7400d2e14e707298a83c3a56de44e1864935b591f23700ae66f"
+      "size": 68672711,
+      "sha256": "24dafc8cf6e4c5ab6303f591d5dba893d44cc35cf298eb0fb39930d73b39f3ac"
     }
   ]
 }

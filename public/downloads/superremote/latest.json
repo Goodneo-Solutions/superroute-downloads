@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "0.6.11",
+  "versionCode": 29,
+  "versionName": "0.6.15",
   "apkUrl": "https://admin.superroute.ca/downloads/superremote/superremote.apk",
-  "sha256": "351af0753aefd7400d2e14e707298a83c3a56de44e1864935b591f23700ae66f",
-  "commit": "acb230bd6"
+  "sha256": "24dafc8cf6e4c5ab6303f591d5dba893d44cc35cf298eb0fb39930d73b39f3ac",
+  "commit": "352b2e8ff"
 }
